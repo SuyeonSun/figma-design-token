@@ -43,13 +43,13 @@ jobs:
 
             - name: Commit generated CSS
               run: |
-                  if git diff --quiet -- build/css/variables.css; then
+                  git add css/variables.css
+                  if git diff --cached --quiet -- css/variables.css; then
                     echo "변환 결과에 변경 사항이 없습니다."
                     exit 0
                   fi
                   git config user.name "github-actions[bot]"
                   git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-                  git add -f build/css/variables.css
                   git commit -m "chore: 디자인 토큰 CSS 변환"
                   git push origin HEAD:design
 

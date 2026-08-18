@@ -18,7 +18,7 @@ const sd = new StyleDictionary({
     css: {
       transformGroup: 'tokens-studio',
       transforms: ['name/kebab'],
-      buildPath: 'build/css/',
+      buildPath: 'css/',
       files: [
         {
           destination: 'variables.css',
