@@ -80,7 +80,7 @@
   --colors-blue-300: #90cdf4;
   --colors-blue-400: #63b3ed;
   --colors-blue-500: #4299e1;
-  --colors-blue-600: #3182ce;
+  --colors-blue-600: #000000;
   --colors-blue-700: #2b6cb0;
   --colors-blue-800: #2c5282;
   --colors-blue-900: #2a4365;
@@ -127,13 +127,13 @@
   --font-weights-heading-bold: 700;
   --font-weights-body-regular: 400;
   --font-weights-body-bold: 700;
-  --font-sizes-h1: 43px;
-  --font-sizes-h2: 34px;
-  --font-sizes-h3: 27px;
-  --font-sizes-h4: 22px;
-  --font-sizes-h5: 18px;
-  --font-sizes-h6: 14px;
-  --font-sizes-body: 14px;
-  --font-sizes-sm: 11.9px;
-  --font-sizes-xs: 9.1px;
+  --font-sizes-h1: 488px;
+  --font-sizes-h2: 391px;
+  --font-sizes-h3: 313px;
+  --font-sizes-h4: 250px;
+  --font-sizes-h5: 200px;
+  --font-sizes-h6: 160px;
+  --font-sizes-body: 160px;
+  --font-sizes-sm: 136px;
+  --font-sizes-xs: 104px;
 }
